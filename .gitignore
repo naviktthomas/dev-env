@@ -2,4 +2,4 @@
 lazy-lock.json
 
 # Tmux
-/tmux/plugins/
+/tmux/.config/tmux/plugins/

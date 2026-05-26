@@ -8,7 +8,7 @@ export ZSH="$HOME/.oh-my-zsh"
 # load a random theme each time Oh My Zsh is loaded, in which case,
 # to know which specific one was loaded, run: echo $RANDOM_THEME
 # See https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
-ZSH_THEME="zsh/dracula"
+ZSH_THEME="onlyteo"
 
 # Which plugins would you like to load?
 # Standard plugins can be found in $ZSH/plugins/
@@ -56,12 +56,12 @@ source $ZSH/oh-my-zsh.sh
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 #
 
-### DRACULA THEME ###
-DRACULA_ARROW_ICON=" \uf061 "
-DRACULA_DISPLAY_CONTEXT=1
-DRACULA_DISPLAY_FULL_CWD=1
-DRACULA_DISPLAY_TIME=1
-DRACULA_TIME_FORMAT="%T"
+### ONLYTEO THEME ###
+ONLYTEO_ARROW_ICON=" \uf061 "
+ONLYTEO_DISPLAY_CONTEXT=1
+ONLYTEO_DISPLAY_FULL_CWD=1
+ONLYTEO_DISPLAY_TIME=1
+ONLYTEO_TIME_FORMAT="%T"
 
 ### ALIASES ###
 unalias gr

@@ -26,6 +26,9 @@ plugins=(
    kubectx
 )
 
+# The theme calls kubectx_prompt_info indirectly through onlyteo_context.
+zstyle ':omz:alpha:plugins:kubectx' async-prompt force
+
 source $ZSH/oh-my-zsh.sh
 
 # User configuration
@@ -59,7 +62,8 @@ source $ZSH/oh-my-zsh.sh
 #
 
 ### KUBECTX PLUGIN ###
-#kubectx_mapping[minikube]="%F{yellow}local:minikube%f"
+kubectx_mapping[dev-gcp]="%F{yellow}nais:dev-gcp%f"
+kubectx_mapping[prod-gcp]="%F{red}nais:prod-gcp%f"
 
 ### ONLYTEO THEME ###
 ONLYTEO_ARROW_ICON=" \uf061 "
@@ -75,6 +79,8 @@ alias gr="gradle-or-gradlew"
 alias grw="gradle-or-gradlew"
 alias zed="zeditor"
 alias minikube="kubectx minikube"
+alias dev="kubectx dev-gcp"
+alias prod="kubectx prod-gcp"
 
 ### ZED EDITOR ###
 export ZED_ALLOW_EMULATED_GPU=1

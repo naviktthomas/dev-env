@@ -100,11 +100,12 @@ onlyteo_context() {
 		if [[ -n "${SSH_CONNECTION-}${SSH_CLIENT-}${SSH_TTY-}" ]] || (( EUID == 0 )); then
 			echo '%n@%m '
 		else
-		    if [ typeset -f kubectx_prompt_info >/dev/null 2>&1 -eq 0 ] && [ ${#kubectx_mapping[@]} -gt 0 ]; then
-		        echo "%n@$(kubectx_prompt_info) "
-		    else
+			if typeset -f kubectx_prompt_info >/dev/null 2>&1; then
+				local context="$(kubectx_prompt_info)"
+				echo "%n@${context:-unknown} "
+			else
 				echo '%n@%F{green}localhost '
-		    fi
+			fi
 		fi
 	fi
 }

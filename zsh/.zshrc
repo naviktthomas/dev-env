@@ -22,6 +22,8 @@ plugins=(
    gradle
    docker
    docker-compose
+   kubectl
+   kubectx
 )
 
 source $ZSH/oh-my-zsh.sh
@@ -56,6 +58,9 @@ source $ZSH/oh-my-zsh.sh
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 #
 
+### KUBECTX PLUGIN ###
+#kubectx_mapping[minikube]="%F{yellow}local:minikube%f"
+
 ### ONLYTEO THEME ###
 ONLYTEO_ARROW_ICON=" \uf061 "
 ONLYTEO_DISPLAY_CONTEXT=1
@@ -65,9 +70,10 @@ ONLYTEO_TIME_FORMAT="%T"
 
 ### ALIASES ###
 unalias gr
-alias vi=vim
-alias gr=gradle-or-gradlew
-alias grw=gradle-or-gradlew
+alias vi="vim"
+alias gr="gradle-or-gradlew"
+alias grw="gradle-or-gradlew"
+alias minikube="kubectx minikube"
 
 ### SDK MAN ### 
 export SDKMAN_DIR="$HOME/.sdkman"

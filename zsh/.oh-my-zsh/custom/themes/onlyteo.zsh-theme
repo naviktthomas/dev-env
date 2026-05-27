@@ -10,7 +10,6 @@
 source ${0:A:h}/lib/async.zsh
 autoload -Uz add-zsh-hook
 setopt PROMPT_SUBST
-typeset -g -A kubectx_mapping
 async_init
 PROMPT=''
 # }}}
@@ -80,7 +79,7 @@ onlyteo_arrow() {
 	fi
 }
 
-# arrow is green if last command was successful, red if not, 
+# arrow is green if last command was successful, red if not,
 # turns yellow in vi command mode
 PROMPT+='%(1V:%F{yellow}:%(?:%F{green}:%F{red}))%B$(onlyteo_arrow start)'
 # }}}
@@ -101,16 +100,11 @@ onlyteo_context() {
 		if [[ -n "${SSH_CONNECTION-}${SSH_CLIENT-}${SSH_TTY-}" ]] || (( EUID == 0 )); then
 			echo '%n@%m '
 		else
-			if (( $+commands[kubectl] )); then
-				local current_context=$(kubectl config current-context 2> /dev/null)
-				if [[ -n "$current_context" ]]; then
-					echo "%n@${kubectx_mapping[$current_context]:-${current_context:gs/%/%%}}"
-				else
-					echo '%n@%F{green}localhost '
-				fi
-			else
+		    if [ typeset -f kubectx_prompt_info >/dev/null 2>&1 -eq 0 ] && [ ${#kubectx_mapping[@]} -gt 0 ]; then
+		        echo "%n@$(kubectx_prompt_info) "
+		    else
 				echo '%n@%F{green}localhost '
-			fi
+		    fi
 		fi
 	fi
 }
@@ -144,9 +138,9 @@ PROMPT+='$(custom_variable_prompt)'
 onlyteo_git_status() {
 	(( ! ONLYTEO_DISPLAY_GIT )) && return
 	cd "$1"
-	
+
 	local ref branch lockflag
-	
+
 	(( ONLYTEO_GIT_NOLOCK )) && lockflag="--no-optional-locks"
 
 	ref=$(=git $lockflag symbolic-ref --quiet HEAD 2>/dev/null)
@@ -158,13 +152,13 @@ onlyteo_git_status() {
 	esac
 
 	branch=${ref#refs/heads/}
-	
+
 	if [[ -n $branch ]]; then
 		echo -n "${ZSH_THEME_GIT_PROMPT_PREFIX}${branch}"
 
 		local git_status icon
 		git_status="$(LC_ALL=C =git $lockflag status 2>&1)"
-		
+
 		if [[ "$git_status" =~ 'new file:|deleted:|modified:|renamed:|Untracked files:' ]]; then
 			echo -n "$ZSH_THEME_GIT_PROMPT_DIRTY"
 		else
@@ -215,7 +209,7 @@ onlyteo_defwidget() {
 
 	# if already defined, return
 	[[ "${prev[4]}" = $fname ]] && return
-	
+
 	oldfn=${prev[4]:-$1}
 
 	zle -N dracula-old-$oldfn $oldfn

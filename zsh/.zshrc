@@ -75,6 +75,9 @@ alias gr="gradle-or-gradlew"
 alias grw="gradle-or-gradlew"
 alias minikube="kubectx minikube"
 
+### ZED EDITOR ###
+export ZED_ALLOW_EMULATED_GPU=1
+
 ### SDK MAN ### 
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"

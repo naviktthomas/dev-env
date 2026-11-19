@@ -77,8 +77,9 @@ alias minikube="kubectx minikube"
 
 ### ZED EDITOR ###
 export ZED_ALLOW_EMULATED_GPU=1
+export ZED_DEVICE_ID="0x0405 zed"
 
-### SDK MAN ### 
+### SDK MAN ###
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
 
@@ -86,3 +87,6 @@ export SDKMAN_DIR="$HOME/.sdkman"
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+# OpenCode
+export PATH=/home/onlyteo/.opencode/bin:$PATH

@@ -4,3 +4,7 @@ nvim-pack-lock.json
 
 # Tmux
 /tmux/.config/tmux/plugins/
+
+# Agents
+/agents/.agents/skills/.trash/
+/agents/.agents/skills/synced/

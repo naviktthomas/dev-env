@@ -1,0 +1,15 @@
+// Base keymap is JetBrains (see settings.jsonc); only personal overrides live here.
+[
+  {
+    "context": "ProjectPanel",
+    "bindings": {
+      "ctrl-shift-e": "workspace::ActivateNextPane"
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-shift-e": "project_panel::ToggleFocus"
+    }
+  }
+]

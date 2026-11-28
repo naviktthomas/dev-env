@@ -1,4 +1,3 @@
-// Base keymap is JetBrains (see settings.json); only personal overrides live here.
 [
   {
     "context": "ProjectPanel",

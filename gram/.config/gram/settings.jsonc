@@ -1,0 +1,47 @@
+// Gram settings — see gram://docs/configuring-gram
+// `gram: open default settings` shows all defaults.
+{
+  "base_keymap": "JetBrains",
+  "ui_font_size": 14,
+  "buffer_font_size": 14,
+  "ui_font_family": "JetBrainsMono Nerd Font",
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "theme": {
+    "mode": "system",
+    "light": "Melange Light",
+    "dark": "Melange Dark"
+  },
+  "autosave": "on_focus_change",
+  "restore_on_startup": "last_session",
+  "preview_tabs": {
+    "enabled": false
+  },
+  "tabs": {
+    "show_diagnostics": "all",
+    "git_status": true,
+    "file_icons": true
+  },
+  "project_panel": {
+    "dock": "left",
+    "show_diagnostics": "all"
+  },
+  "outline_panel": {
+    "dock": "right"
+  },
+  "git": {
+    "inline_blame": {
+      "enabled": true
+    }
+  },
+  "inlay_hints": {
+    "enabled": true
+  },
+  "diagnostics": {
+    "inline": {
+      "enabled": true
+    }
+  },
+  "terminal": {
+    "font_family": "JetBrainsMono Nerd Font"
+  }
+}

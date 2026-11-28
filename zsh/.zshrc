@@ -79,6 +79,9 @@ alias minikube="kubectx minikube"
 export ZED_ALLOW_EMULATED_GPU=1
 export ZED_DEVICE_ID="0x0405 zed"
 
+### GRAM EDITOR ###
+export GRAM_ALLOW_EMULATED_GPU=1
+
 ### SDK MAN ###
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"

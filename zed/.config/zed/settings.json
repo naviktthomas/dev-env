@@ -1,12 +1,7 @@
-// Zed settings
-//
-// For information on how to configure Zed, see the Zed
-// documentation: https://zed.dev/docs/configuring-zed
-//
-// To see all of Zed's default settings without changing your
-// custom settings, run `zed: open default settings` from the
-// command palette (cmd-shift-p / ctrl-shift-p)
+// Zed settings — see https://zed.dev/docs/configuring-zed
+// `zed: open default settings` shows all defaults.
 {
+  "base_keymap": "JetBrains",
   "ui_font_size": 16,
   "buffer_font_size": 15,
   "ui_font_family": "JetBrainsMono Nerd Font",
@@ -16,18 +11,47 @@
     "light": "One Light",
     "dark": "Tokyo Night Moon"
   },
+  "auto_install_extensions": {
+    "tokyo-night": true,
+    "catppuccin": true,
+    "dracula": true,
+    "git-firefly": true,
+    "html": true,
+    "emmet": true,
+    "scss": true,
+    "just": true,
+    "lua": true,
+    "sql": true,
+    "toml": true,
+    "xml": true
+  },
+  "autosave": "on_focus_change",
+  "restore_on_startup": "last_session",
+  "preview_tabs": {
+    "enabled": false
+  },
   "tabs": {
-    "show_diagnostics": "all"
+    "show_diagnostics": "all",
+    "git_status": true,
+    "file_icons": true
   },
   "project_panel": {
     "dock": "left",
     "show_diagnostics": "all"
   },
   "outline_panel": {
-    "dock": "right",
+    "dock": "right"
   },
   "title_bar": {
     "show_branch_status_icon": true
+  },
+  "git": {
+    "inline_blame": {
+      "enabled": true
+    }
+  },
+  "inlay_hints": {
+    "enabled": true
   },
   "diagnostics": {
     "inline": {
@@ -35,6 +59,9 @@
     }
   },
   "semantic_tokens": "combined",
+  "terminal": {
+    "font_family": "JetBrainsMono Nerd Font"
+  },
   "languages": {},
   "telemetry": {
     "diagnostics": false,

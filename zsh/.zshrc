@@ -73,6 +73,7 @@ unalias gr
 alias vi="vim"
 alias gr="gradle-or-gradlew"
 alias grw="gradle-or-gradlew"
+alias zed="zeditor"
 alias minikube="kubectx minikube"
 
 ### ZED EDITOR ###

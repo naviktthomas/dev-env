@@ -77,7 +77,6 @@ unalias gr
 alias vi="vim"
 alias gr="gradle-or-gradlew"
 alias grw="gradle-or-gradlew"
-alias zed="zeditor"
 alias minikube="kubectx minikube"
 alias dev="kubectx dev-gcp"
 alias prod="kubectx prod-gcp"
@@ -100,3 +99,6 @@ export NVM_DIR="$HOME/.nvm"
 
 # OpenCode
 export PATH=/home/onlyteo/.opencode/bin:$PATH
+
+# Kafka
+export PATH=/opt/kafka/bin:$PATH

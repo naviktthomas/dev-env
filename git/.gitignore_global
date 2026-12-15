@@ -1,5 +1,3 @@
-application-onlyteo*.yml
-docker-compose.onlyteo.yml
-logback-onlyteo.xml
-
-**/.claude/settings.local.json
+application-thomas*.yml
+docker-compose.thomas*.yml
+logback-thomas*.xml

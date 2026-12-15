@@ -1,7 +1,7 @@
 [user]
-    name = Teo
-    email = dev@onlyteo.com
-    signingkey = ~/.ssh/id_ed25519
+    name = Thomas Johansen
+    email = thomas.johansen3@nav.no
+    signingkey = ~/.ssh/id_ed25519.pub
 [alias]
     a = add
     aa = add --all
@@ -24,7 +24,6 @@
     unstage = reset --
     purge = !git reset -- && git checkout -- .
 [core]
-    editor = vim
     autocrlf = input
     longpaths = true
     excludesfile = ~/.gitignore_global
@@ -35,7 +34,9 @@
     prune = true
 [init]
     defaultBranch = main
-[gpg]
-    format = ssh
 [commit]
     gpgsign = true
+[gpg]
+    format = ssh
+[gpg "ssh"]
+    allowedSignersFile = ~/.config/git/allowed-signers
